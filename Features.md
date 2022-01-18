@@ -1,7 +1,12 @@
 Turn your Android device into a full blown Linux device that can connect through a USB Hub to your Astrophotography equipments
 
+### Base Features
+
 * INDI Library is an open source software to control astronomical equipment.
 * Remote Desktop via VNC
+* SSH remote access
+
+### Additional Features
 * KStars planetarium software
 * Ekos observatory control and automation tool
 * Ubuntu 21.04 Hirsute Hippo
