@@ -2,7 +2,7 @@ Turn your Android device into a full blown Linux device that can connect through
 
 ### Base Features
 
-* INDI Library is an open source software to control astronomical equipment.
+* INDI Library open source software to control astronomical equipment.
 * Remote Desktop via VNC
 * SSH remote access
 
